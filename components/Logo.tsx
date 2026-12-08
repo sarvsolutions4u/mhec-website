@@ -13,9 +13,10 @@ export default function Logo({ inverted = false, compact = false }: { inverted?:
         className="h-11 w-auto"
       />
       {!compact && (
-        <span className={`font-display leading-[1.05] ${inverted ? "text-white" : "text-ink"}`}>
-          <span className="block text-[1.05rem] font-bold tracking-tight">Muscat Higher</span>
-          <span className="block text-[1.05rem] font-bold tracking-tight">Education Centre</span>
+        <span
+          className={`font-display whitespace-nowrap text-[0.9rem] min-[400px]:text-[1rem] sm:text-[1.1rem] xl:text-[1.05rem] 2xl:text-[1.15rem] font-bold tracking-tight leading-none ${inverted ? "text-white" : "text-ink"}`}
+        >
+          Muscat Higher Education Centre
         </span>
       )}
     </Link>
